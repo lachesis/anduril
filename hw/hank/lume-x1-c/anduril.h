@@ -76,7 +76,7 @@
 #define DEFAULT_LEVEL  (50+20)  // highest "medium gear" level
 #define MAX_1x7135     (50+20)  // about 30 - 40 lm
 
-#define RAMP_SMOOTH_FLOOR    1    // Lachesis wants the firefly levels reachable
+#define RAMP_SMOOTH_FLOOR    7    // Lachesis: lowest visibly usable level (1-6 invisible)
 #define RAMP_SMOOTH_CEIL   (130+20)
 
 // 10 30 [50] 70 90 110 130
@@ -153,4 +153,8 @@
 
 // Lachesis customization - ramp at 1/2 speed to enjoy the low modes more
 #define DEFAULT_RAMP_SPEED 2
+
+// Lachesis customization - lockout momentary uses the original ramp minimum
+// (original RAMP_SMOOTH_FLOOR was level 4; ramp grew by 20 firefly levels)
+#define LOCKOUT_MOON_LEVEL (4+20)
 

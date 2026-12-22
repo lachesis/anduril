@@ -19,7 +19,11 @@ uint8_t lockout_state(Event event, uint16_t arg) {
         ((B_CLICK | B_PRESS) == (event & (B_CLICK | B_PRESS)))
         && (click_num <= 2)
     ) {
+        #ifdef LOCKOUT_MOON_LEVEL
+        uint8_t lvl = LOCKOUT_MOON_LEVEL;
+        #else
         uint8_t lvl = cfg.ramp_floors[0];
+        #endif
         // hold: lowest floor
         if (1 == click_num) {  // 1st click
             if (cfg.ramp_floors[1] < lvl) lvl = cfg.ramp_floors[1];
