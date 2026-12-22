@@ -225,3 +225,15 @@
 // (but allow disabling this feature per build)
 #define USE_CHANNEL_PER_STROBE
 
+// Lachesis customizations
+#define SIMPLE_UI_ACTIVE 0
+#undef DEFAULT_SMOOTH_STEPS_STYLE
+#define DEFAULT_SMOOTH_STEPS_STYLE 0
+#define DEFAULT_POST_OFF_VOLTAGE_SECONDS 0
+#define RGB_LED_OFF_DEFAULT auxrgb_cfg_byte(aux_low_e, aux_rgb_voltage_e)
+#define RGB_LED_LOCKOUT_DEFAULT auxrgb_cfg_byte(aux_low_e, aux_rgb_voltage_e)
+
+// Even more aggressive Lachesis customizations .. rip out whole sections I don't use
+//#undef USE_SMOOTH_STEPS
+//#undef USE_POST_OFF_VOLTAGE
+
